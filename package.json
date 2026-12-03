@@ -1,0 +1,33 @@
+{
+  "name": "obsidian-postcss",
+  "version": "1.0.0",
+  "description": "PostCSS 8 prebuilt for the Obsidian/browser environment (no Node.js dependencies)",
+  "main": "src/postcss.js",
+  "types": "src/postcss.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/postcss.d.ts",
+      "default": "./src/postcss.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "obsidian",
+    "postcss",
+    "css"
+  ],
+  "author": "sunbooshi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunbooshi/obsidian-postcss.git"
+  },
+  "homepage": "https://github.com/sunbooshi/obsidian-postcss#readme",
+  "bugs": {
+    "url": "https://github.com/sunbooshi/obsidian-postcss/issues"
+  }
+}
